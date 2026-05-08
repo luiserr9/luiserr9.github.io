@@ -1,2 +1,2 @@
-# luiserr9.github.io
+# Política de Privacidad
 #hola mundo page github pages
